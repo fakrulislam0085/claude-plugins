@@ -17,8 +17,30 @@
       "description": "A red team of AI agents that attacks your hackathon idea, build and submission the way the jury will, before the jury does. Set-up and research before the event, four red-team agents and a 4-mode workflow (ideas, compare, build, final) during it, a submission check at the end. Read-only.",
       "version": "1.1.1",
       "category": "productivity",
-      "keywords": ["hackathon", "red-team", "agents", "workflow"],
+      "keywords": [
+        "hackathon",
+        "red-team",
+        "agents",
+        "workflow"
+      ],
       "homepage": "https://github.com/fakrulislam0085/hackathon-red-team"
+    },
+    {
+      "name": "content-agents",
+      "source": {
+        "source": "github",
+        "repo": "fakrulislam0085/content-agents"
+      },
+      "description": "8 agents that help one person make content: find ideas, plan, pick effects, edit talking videos, color grade, check, read the numbers and audit the setup. None of them posts for you.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": [
+        "content",
+        "instagram",
+        "video-editing",
+        "agents"
+      ],
+      "homepage": "https://github.com/fakrulislam0085/content-agents"
     }
   ]
 }

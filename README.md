@@ -15,6 +15,7 @@ Then install any plugin below with `/plugin install <name>@fakhrul-builds`.
 | Plugin | What it does | Install |
 |---|---|---|
 | **[hackathon-red-team](https://github.com/fakrulislam0085/hackathon-red-team)** | Runs your hackathon: setup and research of past winners and judges before it, a red team of AI agents that attacks your idea, build and submission the way the jury will, and a submission check at the end. Works whether your team builds separate versions or one together. | `/plugin install hackathon-red-team@fakhrul-builds` |
+| **[content-agents](https://github.com/fakrulislam0085/content-agents)** | 8 agents that help one person make content: ideas, a 15-day plan, effects, editing, color, a check before posting, your numbers and a weekly audit. None of them posts for you. | `/plugin install content-agents@fakhrul-builds` |
 
 More are coming. Each plugin has its own repo with a README that explains how to use and customise it.
 
